@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Akanksa-AI/static/css/main.200e2efe.css",
+    "main.js": "/Akanksa-AI/static/js/main.73d2eb20.js",
+    "index.html": "/Akanksa-AI/index.html",
+    "main.200e2efe.css.map": "/Akanksa-AI/static/css/main.200e2efe.css.map",
+    "main.73d2eb20.js.map": "/Akanksa-AI/static/js/main.73d2eb20.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.200e2efe.css",
+    "static/js/main.73d2eb20.js"
+  ]
+}
